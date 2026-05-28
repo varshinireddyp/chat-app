@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import './index.css'
 
-const BACKEND_URL = 'http://localhost:3001'
+const BACKEND_URL = 'https://chat-app-tz7n.onrender.com'
 
 function App() {
   const [messages, setMessages] = useState([])
